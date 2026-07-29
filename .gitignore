@@ -1,0 +1,40 @@
+# Raw datasets — never commit; keep only the data/README.md guide
+data/*
+!data/README.md
+
+# Experiment artifacts
+results/
+outputs/
+logs/
+compare/
+cache/
+*.xlsx
+
+# Trained models / payloads
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

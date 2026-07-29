@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.9.0
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+pytorch-tabnet==4.1.0
+openml==0.15.0
+einops==0.8.0
+tab-transformer-pytorch==0.3.0
+scipy==1.14.1
+matplotlib==3.9.2
+seaborn==0.13.2
+openpyxl==3.1.5
